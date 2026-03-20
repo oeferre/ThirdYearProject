@@ -1,0 +1,11 @@
+scripts/.idea
+scripts/__pycache__
+scripts/out_plots
+
+build
+log-*.txt
+
+.vscode
+profile.*
+.idea
+cmake-build-debug/
